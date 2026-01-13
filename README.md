@@ -37,7 +37,7 @@ Welcome to my professional portfolio! This is a high-performance, responsive web
 
 1. **Clone the repository:**
    ```bash
-   [git clone https://github.com/yourusername/hps-portfolio.git](https://github.com/harshu0001/my-portfolio.git)
+   git clone https://github.com/harshu0001/my-portfolio.git
    cd my-portfolio
    ```
 
